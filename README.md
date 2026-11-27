@@ -1,8 +1,8 @@
 # ITPE 122 — Assignment 1
 
 **Full Name:** Raymondell Morales  
-**Section:** [IT2E]  
-**GitHub Username:** [Dellulu69]
+**Section:** IT2E  
+**GitHub Username:** Dellulu69
 
 ## About This Repository
 
