@@ -59,9 +59,11 @@ Rendering is the process of turning the website's code into the webpage you can 
 
 ## A4. Questions
 1.
-The client is my laptop because it runs the web browser and requests the website. The server is the computer that hosts the website and sends its files and information back to my browser.
+    The client is my laptop because it runs the web browser and requests the website. The server is the computer that hosts the website and sends its files and information back to my browser.
+
 2.
 The browser would show an error saying that the website cannot be reached or that the server's IP address could not be found. This happens because DNS failed to find the IP address connected to the domain name.
+
 3.
 - 200 – OK: The request was successful. Example: I visit the DOrSU homepage and it loads successfully.
 - 301 – Moved Permanently: The requested page has permanently moved to another URL. Example: An old website address automatically redirects me to its new address.
